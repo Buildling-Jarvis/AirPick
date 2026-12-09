@@ -1,4 +1,4 @@
 <resources>
-    <string name="app_name">VoiceAnswer</string>
-    <string name="accessibility_service_description">Lets VoiceAnswer answer or reject incoming calls and switch on the speaker when you say your phrase while the phone is ringing. Works fully offline; no audio leaves the phone.</string>
+    <string name="app_name">AirPick</string>
+    <string name="accessibility_service_description">Lets AirPick answer or reject incoming calls and switch on the speaker when you say your phrase while the phone is ringing. Works fully offline; no audio leaves the phone.</string>
 </resources>

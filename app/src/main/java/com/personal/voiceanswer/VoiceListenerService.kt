@@ -28,10 +28,11 @@ class VoiceListenerService : Service() {
                 append(" or \"${Prefs.rejectPhrase(this@VoiceListenerService, lang)}\" to reject")
         }
         val notification = NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("VoiceAnswer is listening")
+            .setContentTitle("AirPick is listening")
             .setContentText(text)
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))
-            .setSmallIcon(android.R.drawable.ic_btn_speak_now)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setColor(0xFF0E9F6E.toInt())
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .setOngoing(true)
             .build()
